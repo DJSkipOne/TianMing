@@ -1,13 +1,12 @@
 {
-  "sha256": "d292d12d7514be61f3e31f4d218fd162d96eaed78201801b4929998f47905fe3",
+  "size": 472835470,
   "url": "https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip",
   "version": "1.21",
-  "size": 472835470,
+  "mandatory": false,
+  "sha256": "d292d12d7514be61f3e31f4d218fd162d96eaed78201801b4929998f47905fe3",
   "mirrors": [
     "https://ghfast.top/https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip",
-    "https://ghproxy.net/https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip",
     "https://gh-proxy.com/https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip"
   ],
-  "mandatory": false,
   "notes": "首个可自动更新版本：县衙录事与官场事件链、纸娃娃换装、世界地图优化。"
 }
