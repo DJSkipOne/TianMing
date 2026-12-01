@@ -1,12 +1,12 @@
 {
-  "size": 472835470,
-  "url": "https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip",
-  "version": "1.21",
-  "mandatory": false,
-  "sha256": "d292d12d7514be61f3e31f4d218fd162d96eaed78201801b4929998f47905fe3",
+  "notes": "最新完整包：补上 1.21 之后的全部改动（启程页立绘框、军务与请供面板、事件池扩充）。",
+  "url": "https://github.com/DJSkipOne/TianMing/releases/download/v1.22/tianming_1.22.zip",
   "mirrors": [
-    "https://ghfast.top/https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip",
-    "https://gh-proxy.com/https://github.com/DJSkipOne/TianMing/releases/download/v1.21/tianming_1.21.zip"
+    "https://ghfast.top/https://github.com/DJSkipOne/TianMing/releases/download/v1.22/tianming_1.22.zip",
+    "https://gh-proxy.com/https://github.com/DJSkipOne/TianMing/releases/download/v1.22/tianming_1.22.zip"
   ],
-  "notes": "首个可自动更新版本：县衙录事与官场事件链、纸娃娃换装、世界地图优化。"
+  "size": 568243750,
+  "sha256": "1f6b360aa192fd2659ac33c1c25b1d93f3a10acbcee8fd400de51ceaffe25f2c",
+  "mandatory": false,
+  "version": "1.22"
 }
